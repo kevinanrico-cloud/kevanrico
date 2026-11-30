@@ -241,6 +241,7 @@ h2.big .ser{font-size:1.08em;letter-spacing:-.01em}
 .chead{padding:0 var(--pad);max-width:1680px;margin:0 auto 26px}
 .chead h3{font-weight:600;font-size:clamp(30px,3.4vw,56px);letter-spacing:-.035em;line-height:1}
 .gal{padding:0 var(--pad);max-width:1680px;margin:0 auto;columns:3 280px;column-gap:clamp(20px,2.6vw,40px)}
+.gal figure.wide{column-span:all;margin-top:clamp(20px,2.6vw,40px)}
 .gal figure{break-inside:avoid;margin-bottom:clamp(20px,2.6vw,40px);overflow:hidden;border-radius:var(--r);background:var(--bg2)}
 .gal.w{columns:2 360px}.gal.one{columns:1}.gal figure.clear{background:none;overflow:visible;border-radius:0}.gal figure.clear img{width:auto;max-width:100%;margin:0 auto}.media.clear{background:none;padding:6% 0;overflow:visible;clip-path:none;opacity:0;transition:opacity 1.2s var(--ease)}.in .media.clear{opacity:1}.media.clear img{transform:none!important}.media.clear img,.lead.clear img{width:auto!important;max-width:100%;max-height:640px;margin:0 auto;object-fit:contain}
 .gal img{width:100%;height:auto;animation:gin .9s var(--ease) both}
@@ -388,7 +389,7 @@ p,.cap p,.chero p,.bio,.stmt,.hside p{text-wrap:pretty}h1,h2,h3{text-wrap:balanc
 {
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function init(C){
-const P=(C.projects||[]).map(p=>({id:String(p.slug||'').replace(/[^a-zA-Z0-9-]/g,''),no:esc(p.number),c:esc(p.client),cat:/brand/i.test(p.category||'')?'bs':/ui|digital/i.test(p.category||'')?'ui':'kv',sec:esc(p.sector),t:esc(p.tagline),h:esc(p.headline),d:esc(p.description),role:esc(p.role),scope:esc(p.scope),cv:esc(p.cover),g:(p.gallery||[]).map(esc),col:+p.gallery_columns||3,ch:esc(p.challenge),th:esc(p.thinking),did:(p.did||[]).map(esc).filter(Boolean),out:esc(p.outcome),fx:(p.facts||[]).map(f=>({k:esc(f.label),v:esc(f.value)})).filter(f=>f.k&&f.v)}));
+const P=(C.projects||[]).map(p=>({id:String(p.slug||'').replace(/[^a-zA-Z0-9-]/g,''),no:esc(p.number),c:esc(p.client),cat:[p.category,...(Array.isArray(p.also_in)?p.also_in:[])].filter(Boolean).map(x=>/brand/i.test(x)?'bs':/ui|digital/i.test(x)?'ui':'kv').filter((v,i,a)=>a.indexOf(v)==i).join(' ')||'kv',sec:esc(p.sector),t:esc(p.tagline),h:esc(p.headline),d:esc(p.description),role:esc(p.role),scope:esc(p.scope),cv:esc(p.cover),g:(p.gallery||[]).map(esc),col:+p.gallery_columns||3,ch:esc(p.challenge),th:esc(p.thinking),did:(p.did||[]).map(esc).filter(Boolean),out:esc(p.outcome),fx:(p.facts||[]).map(f=>({k:esc(f.label),v:esc(f.value)})).filter(f=>f.k&&f.v)}));
 const U=(C.unreleased||[]).map(esc);
 const EXP=(C.experience||[]).map(e=>[esc(e.years),esc(e.company),esc(e.role)]);
 const CAPS=(C.capabilities||[]).map(c=>[esc(c.title),esc(c.description),esc(c.examples)]);
@@ -453,7 +454,7 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retur
 $$('[data-n]').forEach(b=>cio.observe(b));
 
 /* filters & view */
-$$('[data-f]').forEach(b=>b.addEventListener('click',()=>{$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;$$('.card,.lrow').forEach(c=>{c.classList.toggle('hid',f!='all'&&c.dataset.cat!=f);c.style.display=c.classList.contains('hid')?'none':''});$('#cards').classList.toggle('flat',f!='all');$$('.card').forEach(c=>c.classList.add('in'));lenis&&lenis.resize()}));
+$$('[data-f]').forEach(b=>b.addEventListener('click',()=>{$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;$$('.card,.lrow').forEach(c=>{c.classList.toggle('hid',f!='all'&&!c.dataset.cat.split(' ').includes(f));c.style.display=c.classList.contains('hid')?'none':''});$('#cards').classList.toggle('flat',f!='all');$$('.card').forEach(c=>c.classList.add('in'));lenis&&lenis.resize()}));
 $$('[data-v]').forEach(b=>b.addEventListener('click',()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v=='list';$('#list').classList.toggle('on',l);$('#cards').classList.toggle('off',l);lenis&&lenis.resize()}));
 
 /* cursor + preview */
@@ -477,7 +478,7 @@ $$('.card,.lrow').forEach(c=>{c.addEventListener('click',()=>open(c.dataset.id))
 /* case sheet */
 const cs=$('#case');let lastFocus=null;
 function render(p){const i=P.indexOf(p),n=P[(i+1)%P.length];
- const gal=p.g.map((g,i)=>{const cls=/_cutout/.test(g)?'clear':/p08_113/.test(g)?'logo':'';return `<figure class="${cls}"><img src="${im(g)}" alt="${p.c} work" style="animation-delay:${.25+i*.08}s"></figure>`}).join('');
+ const gal=p.g.map((g,i)=>{const cls=(/_cutout/.test(g)?'clear':/p08_113/.test(g)?'logo':'')+(/_wide/.test(g)?' wide':'');return `<figure class="${cls}"><img src="${im(g)}" alt="${p.c} work" style="animation-delay:${.25+i*.08}s"></figure>`}).join('');
  cs.innerHTML=`<div class="cbar"><span class="mono"><span class="acc">${p.no}</span> — ${p.c}</span><button class="x" id="x">Close ✕</button></div>
  <div class="chero"><div><div class="no">${p.no}</div><h2>${p.c}</h2><span class="ser">${p.t}</span><p>${p.d}</p>
  <dl class="kv"><dt class="mono">Role</dt><dd>${p.role}</dd><dt class="mono">Scope</dt><dd>${p.scope}</dd><dt class="mono">Sector</dt><dd>${p.sec}</dd></dl></div>
@@ -493,7 +494,7 @@ function render(p){const i=P.indexOf(p),n=P[(i+1)%P.length];
  <a class="next" data-id="${n.id}" tabindex="0" role="link"><span class="mono mut">Next project — ${n.no}</span><b>${n.c} →</b></a>`;
  cs.scrollTop=0;noWidow(cs);$('#x').onclick=close;const nx=cs.querySelector('.next');nx.onclick=()=>open(n.id);nx.onkeydown=e=>{if(e.key=='Enter')open(n.id)};
 }
-function show(){const id=location.hash.slice(1),p=P.find(x=>x.id==id);
+function show(){if(location.hash=='#pelita-air-app'){location.replace('#pelita-air');return}const id=location.hash.slice(1),p=P.find(x=>x.id==id);
  if(p){if(!cs.classList.contains('on'))lastFocus=document.activeElement;clearTimeout(cs._ct);cs.classList.remove('closing');render(p);cs.classList.add('on');document.documentElement.style.overflow='hidden';setTimeout(()=>cs.focus({preventScroll:true}),50)}
  else if(cs.classList.contains('on')){cs.classList.add('closing');cs.classList.remove('on');clearTimeout(cs._ct);cs._ct=setTimeout(()=>cs.classList.remove('closing'),1200);document.documentElement.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})}
  else if(id&&document.getElementById(id))setTimeout(()=>go(id),400)}

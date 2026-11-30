@@ -287,8 +287,8 @@ function init(C){
  const P=(C.projects||[]);
  const CH=[
   {id:'campaigns',name:['Campaigns','Key visuals'],label:'Campaigns & key visuals',col:'var(--c1)',hex:'#FF6A1F',test:p=>!/brand|ui|digital/i.test(p.category||''),line:'Above-the-line work, where one idea has to hold from billboard to feed.'},
-  {id:'brands-livery',name:['Brand systems','& livery'],label:'Brand systems & livery',col:'var(--c2)',hex:'#2FA84F',test:p=>/brand/i.test(p.category||''),line:'Identities built to be seen at speed — on runways, roads and shelves.'},
-  {id:'digital',name:['Digital','& UI'],label:'Digital & UI',col:'var(--c3)',hex:'#3B6CF6',test:p=>/ui|digital/i.test(p.category||''),line:'Where the brand becomes something people use, not just look at.'}];
+  {id:'brands-livery',name:['Brand systems','& livery'],label:'Brand systems & livery',col:'var(--c2)',hex:'#2FA84F',test:p=>/brand/i.test([p.category,...(p.also_in||[])].join(' ')),line:'Identities built to be seen at speed — on runways, roads and shelves.'},
+  {id:'digital',name:['Digital','& UI'],label:'Digital & UI',col:'var(--c3)',hex:'#3B6CF6',test:p=>/ui|digital/i.test([p.category,...(p.also_in||[])].join(' ')),line:'Where the brand becomes something people use, not just look at.'}];
  CH.forEach(c=>c.items=P.filter(c.test));
  const chs=CH.filter(c=>c.items.length);
  const H=C.hero||{},A=C.about||{},K=C.contact||{};

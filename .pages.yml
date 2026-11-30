@@ -53,6 +53,12 @@ content:
             type: select
             options:
               values: [Campaigns & KV, Brand systems & livery, Digital & UI]
+          - name: also_in
+            label: Also show under (optional extra filters)
+            type: select
+            options:
+              multiple: true
+              values: [Campaigns & KV, Brand systems & livery, Digital & UI]
           - name: sector
             label: Sector
             type: string
@@ -108,7 +114,7 @@ content:
                 max: 30
               extensions: [jpg, jpeg, png, webp]
           - name: gallery_columns
-            label: Gallery columns (1 for wide screen rows; images named *_cutout show without a background)
+            label: Gallery columns (1 for wide screen rows; images named *_cutout show without a background, *_wide span the full width)
             type: select
             options:
               values: ["1", "2", "3"]

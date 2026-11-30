@@ -303,34 +303,36 @@
       "client": "Pelita Air",
       "category": "Brand systems & livery",
       "sector": "Aviation",
-      "tagline": "Rebrand to commercial airline",
-      "headline": "From logo to the runway",
-      "description": "Led the rebranding of Pelita Air as it moved into commercial flight — livery design, supergraphics and in-flight materials such as the safety card.",
-      "role": "Art Director",
-      "scope": "Livery · Supergraphics",
+      "tagline": "One brand, from runway to booking",
+      "headline": "From logo to the runway, and into your pocket",
+      "description": "Led the rebrand of Pelita Air as it moved from charter into scheduled commercial flights, then carried the new identity from the livery and cabin all the way into the booking app.",
+      "role": "Art Director · Brand identity & app UI",
+      "scope": "Rebrand · Livery · Supergraphics · Safety card · Mobile app UI",
       "cover": "img/pelita_photo2.webp",
       "gallery": [
         "img/pelita_brand.webp",
         "img/pelita_livery.webp",
+        "img/pelita_photo1.webp",
+        "img/pelita_photo3.webp",
         "img/p21_330.webp",
         "img/p22_349.webp",
         "img/p22_350.webp",
         "img/p22_351.webp",
         "img/p22_352.webp",
-        "img/pelita_photo1.webp",
-        "img/pelita_photo2.webp",
-        "img/pelita_photo3.webp"
+        "img/pelitaapp_flow_wide_cutout.webp"
       ],
       "gallery_columns": "2",
-      "challenge": "Pelita Air, a Pertamina subsidiary known for charter flights, was relaunching as a scheduled commercial airline. It needed to look like a brand passengers would choose, not an industrial service, and its first Airbus A320s were about to be seen in public.",
-      "thinking": "An aircraft is a billboard that moves at 800 km/h and is mostly seen from far away. The identity had to be bold, simple and recognisable at a distance and from below, while still feeling warm and premium up close in the cabin.",
+      "challenge": "Pelita Air, a Pertamina subsidiary known for charter flights, was relaunching as a scheduled commercial airline. It needed to look like a brand passengers would choose, not an industrial service, from the aircraft on the apron to the app where people book.",
+      "thinking": "An aircraft is a billboard that moves at 800 km/h and is mostly seen from far away, so the identity had to be bold and simple at a distance. The same system then had to feel warm up close in the cabin, and calm on a phone screen, where booking is already stressful.",
       "did": [
-        "Led the rebranding work for the move into commercial flights",
+        "Led the rebrand for the move into commercial flights",
         "Designed the aircraft livery and the supergraphic system",
         "Defined logo usage, construction and the colour palette",
-        "Extended the identity into in-flight materials such as the safety card"
+        "Extended the identity into in-flight materials such as the safety card",
+        "Designed the mobile app UI in Figma: search, choosing a flight, add-ons, payment and confirmation",
+        "Carried the livery’s colours and supergraphic into the interface, with one main decision per screen"
       ],
-      "outcome": "The new livery went public with the first two A320s in April 2022, and Pelita Air flew its first scheduled commercial flight, Jakarta to Bali, on 28 April 2022.",
+      "outcome": "The new livery went public with the first two A320s in April 2022, and Pelita Air flew its first scheduled commercial flight, Jakarta to Bali, on 28 April 2022. The app puts the same airline in passengers’ hands, from search to booking code.",
       "facts": [
         {
           "label": "Launch",
@@ -344,47 +346,14 @@
           "label": "Parent",
           "value": "Pertamina"
         }
-      ]
-    },
-    {
-      "slug": "pelita-air-app",
-      "number": "09",
-      "client": "Pelita Air App",
-      "category": "Digital & UI",
-      "sector": "Aviation",
-      "tagline": "Booking that feels like the brand",
-      "headline": "From search to confirmation",
-      "description": "After the rebrand, Pelita Air needed its new identity to work where customers actually book. I designed the mobile app UI so finding a flight, choosing seats and paying feels quick and calm, and carries the same colours and supergraphic energy as the aircraft.",
-      "role": "UI/UX designer",
-      "scope": "Mobile app · UI/UX",
-      "cover": "img/pelitaapp_cover_cutout.webp",
-      "gallery": [
-        "img/pelitaapp_flow_cutout.webp"
       ],
-      "gallery_columns": "1",
-      "challenge": "A new airline brand only works if it also works where people book. After the rebrand, the mobile app had to carry the same identity and make booking quick and calm.",
-      "thinking": "Booking a flight is stressful, so the UI keeps one main decision on each screen and moves people forward step by step. The brand comes through in colour, the supergraphic and photography, not in decoration that slows people down.",
-      "did": [
-        "Designed the mobile app UI in Figma",
-        "Designed the core flow: home, flight search, choosing a flight, add-ons, payment and confirmation",
-        "Carried the new livery’s colours and supergraphic into the interface",
-        "Designed payment options for cards, virtual accounts and digital wallets"
-      ],
-      "outcome": "A booking flow that feels like the same airline you see on the runway, from search to booking code.",
-      "facts": [
-        {
-          "label": "Flow",
-          "value": "Search → choose flight → pay → confirmation"
-        },
-        {
-          "label": "Platform",
-          "value": "Mobile app UI"
-        }
+      "also_in": [
+        "Digital & UI"
       ]
     },
     {
       "slug": "kalista",
-      "number": "10",
+      "number": "09",
       "client": "Kalista",
       "category": "Brand systems & livery",
       "sector": "EV transport",
@@ -422,7 +391,7 @@
     },
     {
       "slug": "leme",
-      "number": "11",
+      "number": "10",
       "client": "LEME",
       "category": "Brand systems & livery",
       "sector": "Heated tobacco",
@@ -460,7 +429,7 @@
     },
     {
       "slug": "apsari-artisan",
-      "number": "12",
+      "number": "11",
       "client": "Apsari Artisan",
       "category": "Brand systems & livery",
       "sector": "F&B",
@@ -588,7 +557,7 @@
     {
       "title": "Digital that works",
       "description": "Websites and apps that feel like the brand and are easy to use.",
-      "examples": "Asifit · Pelita Air App"
+      "examples": "Asifit · Pelita Air"
     },
     {
       "title": "Team leadership",
