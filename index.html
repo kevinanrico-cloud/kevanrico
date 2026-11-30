@@ -170,6 +170,8 @@ h2.big .ser{font-size:1.08em;letter-spacing:-.01em}
 
 /* experience + caps */
 .egrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,120px)}
+.ehead{border-top:1px solid var(--line);padding-top:16px;margin-bottom:6px}
+.ehead+#exp .erow:first-child{border-top:0}
 .erow{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,.9fr);gap:16px;padding:22px 0;border-top:1px solid var(--line);align-items:baseline;transition:background .3s}
 .erow b{font-weight:600;font-size:clamp(22px,2vw,32px);letter-spacing:-.025em}
 .erow:first-of-type .mono{color:var(--acc)}
@@ -192,8 +194,8 @@ h2.big .ser{font-size:1.08em;letter-spacing:-.01em}
 .rv.in{opacity:1;transform:none}
 
 /* clients */
-.brands{overflow-x:auto;overflow-y:hidden;border-block:1px solid var(--line);padding:28px 0;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}.brands::-webkit-scrollbar{display:none}.brands.drag{cursor:grabbing;user-select:none}
-.brands .row{gap:0}
+.brands{overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;border-block:1px solid var(--line);padding:28px 0;scrollbar-width:none;cursor:grab;}.brands::-webkit-scrollbar{display:none}.brands.drag{cursor:grabbing;user-select:none}
+.brands .row{gap:0;will-change:transform}
 .brands span{font-weight:600;font-size:clamp(40px,6vw,96px);letter-spacing:-.04em;line-height:1;padding:0 .35em;white-space:nowrap;transition:color .3s}
 .brands span:nth-child(odd){font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:-.01em}
 .brands span:hover{color:var(--acc)}
@@ -349,8 +351,8 @@ p,.cap p,.chero p,.bio,.stmt,.hside p{text-wrap:pretty}h1,h2,h3{text-wrap:balanc
       <p class="stmt" id="stmt" style="margin-top:24px"></p>
       <p class="bio" id="bio"></p>
       <div class="stats" id="stats"></div>
-      <div class="egrid" style="margin-top:clamp(60px,7vw,110px);grid-template-columns:minmax(0,1fr)">
-        <div><p class="mono mut" style="margin-bottom:14px">Experience</p><div id="exp"></div></div>
+      <div class="egrid" style="margin-top:clamp(40px,4.5vw,72px);grid-template-columns:minmax(0,1fr)">
+        <div><p class="mono mut ehead">Experience</p><div id="exp"></div></div>
       </div>
     </div>
   </div>
@@ -418,14 +420,14 @@ $('#exp').innerHTML=EXP.map(e=>`<div class="erow rv"><span class="mono mut">${e[
 $('#caps').innerHTML=CAPS.map((c,i)=>`<details class="cap rv" ${i==0?'open':''}><summary>${c[0]}<i>+</i></summary><p>${c[1]}</p>${c[2]?`<p class="mono ex">Seen in — <span>${c[2]}</span></p>`:''}</details>`).join('');$('#capsintro').textContent=C.capabilities_intro||'';
 $('#steps').innerHTML=STEPS.map((s,i)=>`<div class="step rv" style="transition-delay:${i*.12}s"><b class="${i==2?'acc':''}">${String(i+1).padStart(2,'0')}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 const brH=BR.map(b=>`<span>${b}</span><span><em>●</em></span>`).join('');$('#br').innerHTML=brH+brH;
-const bS=$('#bscroll');let bHold=0;
-const bWrap=()=>{const w=$('#br').scrollWidth/2;if(!w)return;if(bS.scrollLeft>=w)bS.scrollLeft-=w;else if(bS.scrollLeft<=0)bS.scrollLeft+=w};
-bS.addEventListener('scroll',bWrap,{passive:true});
-bS.addEventListener('touchstart',()=>bHold=1,{passive:true});addEventListener('touchend',()=>bHold=0,{passive:true});
-let dx=null,dl=0;bS.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;dl=bS.scrollLeft;bS.classList.add('drag');bHold=1});
-addEventListener('pointermove',e=>{if(dx===null)return;bS.scrollLeft=dl-(e.clientX-dx)});
-addEventListener('pointerup',()=>{if(dx===null)return;dx=null;bHold=0;bS.classList.remove('drag')});
-requestAnimationFrame(()=>{bS.scrollLeft=1});
+const bS=$('#bscroll');let bHold=0,bx=0,bv=0,bpx=null,bpy=null,bt=0,bAx=null;
+bS.addEventListener('pointerdown',e=>{if(e.button>0)return;bpx=e.clientX;bpy=e.clientY;bt=performance.now();bv=0;bAx=e.pointerType==='mouse'?'x':null;bHold=1;if(bAx)bS.classList.add('drag')});
+addEventListener('pointermove',e=>{if(bpx===null)return;const ddx=e.clientX-bpx,ddy=e.clientY-bpy;
+ if(!bAx){if(Math.abs(ddx)<6&&Math.abs(ddy)<6)return;bAx=Math.abs(ddx)>Math.abs(ddy)?'x':'y';if(bAx==='y'){bpx=null;bHold=0;return}bS.classList.add('drag')}
+ const n=performance.now();bx+=ddx;bv=ddx/Math.max(n-bt,8)*16;bt=n;bpx=e.clientX;bpy=e.clientY},{passive:true});
+const bUp=()=>{if(bpx===null&&!bHold)return;bpx=null;bHold=0;bS.classList.remove('drag')};addEventListener('pointerup',bUp);addEventListener('pointercancel',bUp);
+bS.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();bx-=e.deltaX}},{passive:false});
+bS.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){bv=-14}else if(e.key==='ArrowLeft'){bv=14}});
 const reel=[...P.map(p=>p.cv),...P.map(p=>p.g[1]||p.g[0]).filter(Boolean)];const half=Math.ceil(reel.length/2);
 const rt=n=>/_cutout/.test(n)?`<span class="rtile"><img src="${im(n)}" alt=""></span>`:`<img src="${im(n)}" alt="">`;const r1=reel.slice(0,half).map(rt).join(''),r2=reel.slice(half).map(rt).join('');
 $('#r1').innerHTML=r1+r1;$('#r2').innerHTML=r2+r2;
@@ -532,7 +534,7 @@ function frame(t){
   const w1=R1.scrollWidth/2,w2=R2.scrollWidth/2,w3=BRr.scrollWidth/2;
   if(w1){o1=((o1%w1)-w1)%w1;R1.style.transform=`translate3d(${o1}px,0,0)`}
   if(w2){o2=((o2%w2)-w2)%w2;R2.style.transform=`translate3d(${o2}px,0,0)`}
-  if(w3&&!bHold){bS.scrollLeft+=.6*k}
+  if(w3){if(!bHold){bx+=bv-.6*k;bv*=.94;if(Math.abs(bv)<.05)bv=0}bx=((bx%w3)-w3)%w3;BRr.style.transform=`translate3d(${bx}px,0,0)`}
   const pr=pimg.parentElement.getBoundingClientRect();pimg.style.transform=`translate3d(0,${(pr.top-innerHeight/2)*-.08-40}px,0)`;
  }
  if(hzOn){const r=hz.getBoundingClientRect(),max=track.scrollWidth-innerWidth,p=Math.max(0,Math.min(1,-r.top/(hz.offsetHeight-innerHeight)));track.style.transform=`translate3d(${-p*max}px,0,0)`;hbar.style.width=p*100+'%'}
