@@ -394,7 +394,7 @@ const im=n=>n;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FINE=matchMedia('(pointer:fine)').matches;
-const noWidow=root=>{(root||document).querySelectorAll('p,.cmeta .ser,.lrow .hm,.chero .ser,.chero p,.story p').forEach(el=>{if(el.dataset.nw||el.textContent.trim().split(/\s+/).length<4)return;const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=tw.nextNode())ns.push(n);let seen=false;for(let k=ns.length-1;k>=0;k--){const v=ns[k].nodeValue;for(let c=v.length-1;c>=0;c--){if(/\S/.test(v[c]))seen=true;else if(seen&&v[c]!==' '){ns[k].nodeValue=v.slice(0,c).replace(/\s+$/,'')+' '+v.slice(c+1);el.dataset.nw=1;return}}}})};
+const noWidow=root=>{(root||document).querySelectorAll('p,.cmeta .ser,.lrow .hm,.chero .ser,.chero p,.story p,.facts dd,.kv dd').forEach(el=>{if(el.dataset.nw||el.textContent.trim().split(/\s+/).length<4)return;const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=tw.nextNode())ns.push(n);let seen=false;for(let k=ns.length-1;k>=0;k--){const v=ns[k].nodeValue;for(let c=v.length-1;c>=0;c--){if(/\S/.test(v[c]))seen=true;else if(seen&&v[c]!==' '){let a=v.slice(0,c).replace(/\s+$/,'');a=a.replace(/\s([·|—–])$/,' $1');ns[k].nodeValue=a+' '+v.slice(c+1);el.dataset.nw=1;return}}}})};
 document.body.classList.remove('nojs');
 $('#htitle').textContent=H.title||'';$('#hintro').textContent=H.intro||'';
 if(A.photo)$('#pimg').src=A.photo;$('#bio').textContent=A.bio||'';
