@@ -71,6 +71,30 @@ content:
           - name: scope
             label: Scope
             type: string
+          - name: challenge
+            label: Case study — The challenge
+            type: text
+          - name: thinking
+            label: Case study — The thinking (shown larger)
+            type: text
+          - name: did
+            label: Case study — What I did (one item per line)
+            type: string
+            list: true
+          - name: outcome
+            label: Case study — The impact (add real results here when you have them)
+            type: text
+          - name: facts
+            label: Case study — Fact cards
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Label
+                type: string
+              - name: value
+                label: Value
+                type: string
           - name: cover
             label: Cover image
             type: image

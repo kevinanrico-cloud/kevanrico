@@ -24,7 +24,26 @@
         "img/p08_117.webp",
         "img/p08_118.webp"
       ],
-      "gallery_columns": "3"
+      "gallery_columns": "3",
+      "challenge": "Fexofenadine 120mg had just become available without a prescription, but the real obstacle wasn’t the shelf. Many Indonesians treat a runny nose and sneezing as a cold or masuk angin, so they reach for the wrong remedy and never think of allergy at all.",
+      "thinking": "You can’t sell a cure for something people don’t believe they have. So the campaign had to do education before persuasion: help people notice their own pattern first. The sudden, repeated sneeze became the hook, because it’s the moment everyone recognises in themselves.",
+      "did": [
+        "Shaped the visual idea behind the Sneeze Journal, a movement that invites people to track when and where their sneezing hits",
+        "Art-directed a five-part key visual series that explains the difference between allergy and a cold at a glance",
+        "Built the look for educational and interactive social content, so the series could live as posts, carousels and prompts",
+        "Kept every piece on one system across the 360° rollout"
+      ],
+      "outcome": "A campaign that turns a medical message into a personal habit. Instead of telling people what they have, it gives them a reason to check, which is what an OTC launch needs before anyone buys.",
+      "facts": [
+        {
+          "label": "Product",
+          "value": "Telfast 120mg (fexofenadine), now sold over the counter in Indonesia as a limited OTC medicine"
+        },
+        {
+          "label": "Format",
+          "value": "360° campaign · 5-part KV series · social"
+        }
+      ]
     },
     {
       "slug": "shell",
@@ -46,7 +65,26 @@
         "img/p10_156.webp",
         "img/p10_157.webp"
       ],
-      "gallery_columns": "3"
+      "gallery_columns": "3",
+      "challenge": "Shell’s B2B lubricant customers aren’t one audience. A mining operator, a factory manager and a workshop mechanic each care about different things, yet the brand had to speak with one voice across all of them.",
+      "thinking": "Instead of designing one hero image, I designed a system: one fixed frame (the red band, the grid, the headline position) and a changeable hero for each industry. Customers see their own world in the picture, while the brand stays instantly recognisable.",
+      "did": [
+        "Led the visual identity and key visuals for the “Performa tanpa batas” B2B campaign",
+        "Designed the sector-by-sector KV system and its layout rules",
+        "Directed and supervised the design team producing the rollout",
+        "Extended the system into collateral, DVR, the Master Mechanic programme and seasonal greeting cards"
+      ],
+      "outcome": "A KV system the team could keep producing from without me redrawing it: new sectors, programmes and seasonal moments all fit the same frame. That consistency is what lets a B2B brand feel big and reliable.",
+      "facts": [
+        {
+          "label": "Client",
+          "value": "Shell Lubricants Indonesia, B2B"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Sector KVs · Collateral · DVR · Seasonal cards"
+        }
+      ]
     },
     {
       "slug": "asifit",
@@ -67,7 +105,27 @@
         "img/asifit_story.webp",
         "img/asifit_dashboard.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "Asifit is Kimia Farma’s herbal breastfeeding supplement made with katuk leaf. A product website usually gets one visit. The brief was to give new mothers a reason to come back, at a stage of life when they’re tired, anxious and short on time.",
+      "thinking": "Mothers don’t need another catalogue; they need reassurance. So the site was designed as a companion rather than a brochure: small daily check-ins, a place to share stories, and a dashboard that answers back with gentle, practical insight. The product appears where it’s genuinely useful, not as a hard sell.",
+      "did": [
+        "Art-directed the website and designed the UI in Figma",
+        "Designed GEMAS, a daily check-in on mood and nutrition in a few taps",
+        "Designed Kisah Kasih Ibu, a story-sharing flow built around a letter-and-envelope metaphor",
+        "Designed the sign-up flow and the personal dashboard that turns answers into insights and recommendations",
+        "Created the key visual direction that carries across the site"
+      ],
+      "outcome": "A brand site that behaves like a product: it gives mothers something useful every day and builds a relationship Kimia Farma can keep talking to, which a one-off campaign page can’t do.",
+      "facts": [
+        {
+          "label": "Product",
+          "value": "Asifit by Kimia Farma: katuk leaf extract with vitamins B1, B2, B6 and B12"
+        },
+        {
+          "label": "Scope",
+          "value": "Website · UI/UX · Key visuals"
+        }
+      ]
     },
     {
       "slug": "wonderful-indonesia",
@@ -85,7 +143,26 @@
         "img/p12_189.webp",
         "img/p12_190.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "Tourism key visuals have to work for two very different audiences at once: Indonesians rediscovering their own country, and international travellers who may know only Bali.",
+      "thinking": "Lead with place, not promotion. The landscape does the persuading; the type and layout stay calm so the destination is the hero, and the system flexes for partner moments without losing the Wonderful Indonesia character.",
+      "did": [
+        "Led visual development for the campaign key visuals",
+        "Designed destination-led KVs that work for local and international audiences",
+        "Adapted the system for a co-promotion with Garuda Indonesia",
+        "Prepared the visuals to roll out across platforms"
+      ],
+      "outcome": "Visuals that can sit next to a national airline’s branding and still read as Wonderful Indonesia first, which is exactly what a country brand needs from partnerships.",
+      "facts": [
+        {
+          "label": "Partner",
+          "value": "Garuda Indonesia co-promotion"
+        },
+        {
+          "label": "Audience",
+          "value": "Domestic and international travellers"
+        }
+      ]
     },
     {
       "slug": "relx",
@@ -108,7 +185,26 @@
         "img/p16_259.webp",
         "img/p16_260.webp"
       ],
-      "gallery_columns": "3"
+      "gallery_columns": "3",
+      "challenge": "RELX had two launches in one half-year: a summer series of three beverage-inspired flavours and an open-system device. The new flavours had to grow the business without simply pulling sales from existing favourites.",
+      "thinking": "Make each flavour feel like its own drink, but make the series feel like one summer. Bright, cold, refreshing cues for each flavour, and one shared line, #DifferentWayToRefresh, that invites people to show how they refresh instead of telling them.",
+      "did": [
+        "Set the visual direction and identity for the H2 launches",
+        "Designed the launch KVs for Orange Juice, Cherry Cola and Triple Berry Punch",
+        "Created the device launch visuals",
+        "Refreshed the brand’s social visuals to match the new tone"
+      ],
+      "outcome": "A flavour series that reads as a collection rather than three separate ads, with a social look the brand could keep using after launch.",
+      "facts": [
+        {
+          "label": "Launches",
+          "value": "3 flavours + 1 open-system device"
+        },
+        {
+          "label": "Line",
+          "value": "#DifferentWayToRefresh"
+        }
+      ]
     },
     {
       "slug": "grabkios",
@@ -129,7 +225,26 @@
         "img/p18_294.webp",
         "img/p18_295.webp"
       ],
-      "gallery_columns": "3"
+      "gallery_columns": "3",
+      "challenge": "GrabKios lets ordinary people earn extra income by selling phone credit, bill payments and other services to their neighbours. The audience was wide (drivers, merchants, independent agents and store owners) and many had never thought of themselves as a business.",
+      "thinking": "People don’t sign up for a feature; they sign up for a better life. “Klub Cuan” framed GrabKios as a club of people earning more, which made joining feel social and aspirational rather than transactional. Each segment saw its own path into the club.",
+      "did": [
+        "Art-directed the integrated Klub Cuan campaign",
+        "Designed in-app gamification screens and push-notification visuals",
+        "Designed on-ground booths for traditional markets and tier-2 malls",
+        "Created social amplification content, with messaging tuned to four segments"
+      ],
+      "outcome": "One idea that worked from a phone screen to a market stall, aimed at the audience mix: GrabDriver partners (50%), food and mart merchants (20%), individual agents (16%) and store owners (14%).",
+      "facts": [
+        {
+          "label": "Channels",
+          "value": "In-app · On-ground · Social · Push"
+        },
+        {
+          "label": "Segments",
+          "value": "4 audiences, one campaign idea"
+        }
+      ]
     },
     {
       "slug": "xl-axiata",
@@ -149,7 +264,26 @@
         "img/p19_310.webp",
         "img/p19_311.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "A telco posts every day across many owned channels, including the CEO’s own social media. At that volume, quality and consistency slip unless someone holds the line.",
+      "thinking": "Speed and brand don’t have to fight. The job was to set clear visual standards and coach the team, so content could move fast without every post needing to be rescued at the end.",
+      "did": [
+        "Oversaw the visual direction for XL Axiata’s social and owned channels",
+        "Guided the Junior Art Director day to day, from concept to final",
+        "Set the visual standards for the CEO’s social media",
+        "Reviewed output for consistency and quality"
+      ],
+      "outcome": "High-volume social that still looks like one brand, and a junior team member who grew into owning more of the work.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Visual direction and team guidance"
+        },
+        {
+          "label": "Channels",
+          "value": "Social · Owned · CEO channel"
+        }
+      ]
     },
     {
       "slug": "pelita-air",
@@ -175,7 +309,30 @@
         "img/pelita_photo2.webp",
         "img/pelita_photo3.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "Pelita Air, a Pertamina subsidiary known for charter flights, was relaunching as a scheduled commercial airline. It needed to look like a brand passengers would choose, not an industrial service, and its first Airbus A320s were about to be seen in public.",
+      "thinking": "An aircraft is a billboard that moves at 800 km/h and is mostly seen from far away. The identity had to be bold, simple and recognisable at a distance and from below, while still feeling warm and premium up close in the cabin.",
+      "did": [
+        "Led the rebranding work for the move into commercial flights",
+        "Designed the aircraft livery and the supergraphic system",
+        "Defined logo usage, construction and the colour palette",
+        "Extended the identity into in-flight materials such as the safety card"
+      ],
+      "outcome": "The new livery went public with the first two A320s in April 2022, and Pelita Air flew its first scheduled commercial flight, Jakarta to Bali, on 28 April 2022.",
+      "facts": [
+        {
+          "label": "Launch",
+          "value": "First commercial flight: Jakarta–Bali, 28 April 2022"
+        },
+        {
+          "label": "Fleet",
+          "value": "Airbus A320"
+        },
+        {
+          "label": "Parent",
+          "value": "Pertamina"
+        }
+      ]
     },
     {
       "slug": "pelita-air-app",
@@ -192,7 +349,26 @@
       "gallery": [
         "img/pelitaapp_flow_cutout.webp"
       ],
-      "gallery_columns": "1"
+      "gallery_columns": "1",
+      "challenge": "A new airline brand only works if it also works where people book. After the rebrand, the mobile app had to carry the same identity and make booking quick and calm.",
+      "thinking": "Booking a flight is stressful, so the UI keeps one main decision on each screen and moves people forward step by step. The brand comes through in colour, the supergraphic and photography, not in decoration that slows people down.",
+      "did": [
+        "Designed the mobile app UI in Figma",
+        "Designed the core flow: home, flight search, choosing a flight, add-ons, payment and confirmation",
+        "Carried the new livery’s colours and supergraphic into the interface",
+        "Designed payment options for cards, virtual accounts and digital wallets"
+      ],
+      "outcome": "A booking flow that feels like the same airline you see on the runway, from search to booking code.",
+      "facts": [
+        {
+          "label": "Flow",
+          "value": "Search → choose flight → pay → confirmation"
+        },
+        {
+          "label": "Platform",
+          "value": "Mobile app UI"
+        }
+      ]
     },
     {
       "slug": "kalista",
@@ -211,7 +387,26 @@
         "img/p24_384.webp",
         "img/p24_385.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "Kalista, part of Indika Energy, provides electric buses and trucks to operators as a service. It needed a brand that operators, cities and passengers would trust, and its vehicles needed to look unmistakably electric on the road.",
+      "thinking": "EV fleets are a promise about the future, so the mark had to feel like movement and energy without falling back on green-leaf clichés. One strong symbol that works on a logo sheet, the side of a bus and a seat cover.",
+      "did": [
+        "Created the brand identity and logo",
+        "Designed the bus livery",
+        "Designed supporting materials such as seat covers",
+        "Created visual direction for video content"
+      ],
+      "outcome": "An identity that now rides on public transport. Kalista has put electric buses into service in Jakarta and Medan, so the livery is seen every day on the street.",
+      "facts": [
+        {
+          "label": "Company",
+          "value": "Kalista, Indika Energy’s commercial EV business"
+        },
+        {
+          "label": "In service",
+          "value": "Electric buses in Jakarta and Medan"
+        }
+      ]
     },
     {
       "slug": "leme",
@@ -230,7 +425,26 @@
         "img/p26_417.webp",
         "img/p26_418.webp"
       ],
-      "gallery_columns": "3"
+      "gallery_columns": "3",
+      "challenge": "LEME was a new entrant in Indonesia’s heated-tobacco category, against established international brands. It needed a full brand presence from day one, from the pack to every piece of content.",
+      "thinking": "A challenger can’t out-spend the leaders, so it has to look more considered. A clean, confident product world that feels premium and modern, built specifically for an Indonesian audience rather than adapted from overseas.",
+      "did": [
+        "Led visual development from brand strategy into execution",
+        "Designed product branding and packaging",
+        "Created the visual assets for content and launch",
+        "Kept every touchpoint on one system"
+      ],
+      "outcome": "A new brand that looked ready to compete from its first appearance, with one consistent world from the pack to the feed.",
+      "facts": [
+        {
+          "label": "Category",
+          "value": "Heated tobacco"
+        },
+        {
+          "label": "Scope",
+          "value": "Packaging · Product branding · Content"
+        }
+      ]
     },
     {
       "slug": "apsari-artisan",
@@ -250,7 +464,26 @@
         "img/p27_433.webp",
         "img/p27_434.webp"
       ],
-      "gallery_columns": "2"
+      "gallery_columns": "2",
+      "challenge": "Apsari Artisan covers food, bakery and coffee. Without clear rules, each line drifts into its own look, and the brand stops feeling like one place.",
+      "thinking": "Write it down. A guideline is how a brand survives being used by many people, so I defined the rules for logo, photography, tone of voice and palette clearly enough that anyone could follow them.",
+      "did": [
+        "Created the brand guidelines",
+        "Defined logo usage and the colour palette",
+        "Set the photo direction for food, bakery and coffee",
+        "Wrote tone-of-voice guidance"
+      ],
+      "outcome": "One brand across three product lines, with a reference the team can use without needing a designer for every decision.",
+      "facts": [
+        {
+          "label": "Lines",
+          "value": "Food · Bakery · Coffee"
+        },
+        {
+          "label": "Deliverable",
+          "value": "Brand guidelines"
+        }
+      ]
     }
   ],
   "unreleased": [

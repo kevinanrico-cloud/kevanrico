@@ -226,6 +226,15 @@ h2.big .ser{font-size:1.08em;letter-spacing:-.01em}
 .kv dt{color:var(--mut)}
 .chero .lead{overflow:hidden;border-radius:var(--r);align-self:start}.chero .lead.clear{overflow:visible;border-radius:0}
 .chero .lead img{width:100%;height:auto}
+.story{max-width:1680px;margin:0 auto;padding:0 var(--pad) clamp(48px,6vw,96px)}
+.srow{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);padding:clamp(26px,3vw,44px) 0;border-top:1px solid var(--line)}
+.slab{color:var(--mut);padding-top:6px}.slab .acc{margin-right:10px}
+.stx{font-size:clamp(18px,1.45vw,22px);line-height:1.5;max-width:760px;text-wrap:pretty}
+.stx.big{font-size:clamp(22px,2vw,32px);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+.did{list-style:none;display:grid;gap:0;max-width:760px}.did li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.45}.did li:first-child{padding-top:4px}.did li:last-child{border-bottom:0}.did .mono{padding-top:4px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:28px;max-width:760px}.facts div{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}.facts dt{color:var(--mut)}.facts dd{margin:8px 0 0;font-size:16px;line-height:1.4}
+@media(max-width:1000px){.srow{grid-template-columns:minmax(0,1fr);gap:12px}}
+.case.closing .story{opacity:0;transform:translateY(28px);transition:opacity .3s ease,transform .45s var(--ease)}
 .chead{padding:0 var(--pad);max-width:1680px;margin:0 auto 26px}
 .chead h3{font-weight:600;font-size:clamp(30px,3.4vw,56px);letter-spacing:-.035em;line-height:1}
 .gal{padding:0 var(--pad);max-width:1680px;margin:0 auto;columns:3 280px;column-gap:clamp(20px,2.6vw,40px)}
@@ -374,7 +383,7 @@ p,.cap p,.chero p,.bio,.stmt,.hside p{text-wrap:pretty}h1,h2,h3{text-wrap:balanc
 {
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function init(C){
-const P=(C.projects||[]).map(p=>({id:String(p.slug||'').replace(/[^a-zA-Z0-9-]/g,''),no:esc(p.number),c:esc(p.client),cat:/brand/i.test(p.category||'')?'bs':/ui|digital/i.test(p.category||'')?'ui':'kv',sec:esc(p.sector),t:esc(p.tagline),h:esc(p.headline),d:esc(p.description),role:esc(p.role),scope:esc(p.scope),cv:esc(p.cover),g:(p.gallery||[]).map(esc),col:+p.gallery_columns||3}));
+const P=(C.projects||[]).map(p=>({id:String(p.slug||'').replace(/[^a-zA-Z0-9-]/g,''),no:esc(p.number),c:esc(p.client),cat:/brand/i.test(p.category||'')?'bs':/ui|digital/i.test(p.category||'')?'ui':'kv',sec:esc(p.sector),t:esc(p.tagline),h:esc(p.headline),d:esc(p.description),role:esc(p.role),scope:esc(p.scope),cv:esc(p.cover),g:(p.gallery||[]).map(esc),col:+p.gallery_columns||3,ch:esc(p.challenge),th:esc(p.thinking),did:(p.did||[]).map(esc).filter(Boolean),out:esc(p.outcome),fx:(p.facts||[]).map(f=>({k:esc(f.label),v:esc(f.value)})).filter(f=>f.k&&f.v)}));
 const U=(C.unreleased||[]).map(esc);
 const EXP=(C.experience||[]).map(e=>[esc(e.years),esc(e.company),esc(e.role)]);
 const CAPS=(C.capabilities||[]).map(c=>[esc(c.title),esc(c.description),esc(c.examples)]);
@@ -385,7 +394,7 @@ const im=n=>n;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FINE=matchMedia('(pointer:fine)').matches;
-const noWidow=root=>{(root||document).querySelectorAll('p,.cmeta .ser,.lrow .hm,.chero .ser,.chero p').forEach(el=>{if(el.dataset.nw||el.textContent.trim().split(/\s+/).length<4)return;const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=tw.nextNode())ns.push(n);let seen=false;for(let k=ns.length-1;k>=0;k--){const v=ns[k].nodeValue;for(let c=v.length-1;c>=0;c--){if(/\S/.test(v[c]))seen=true;else if(seen&&v[c]!==' '){ns[k].nodeValue=v.slice(0,c).replace(/\s+$/,'')+' '+v.slice(c+1);el.dataset.nw=1;return}}}})};
+const noWidow=root=>{(root||document).querySelectorAll('p,.cmeta .ser,.lrow .hm,.chero .ser,.chero p,.story p').forEach(el=>{if(el.dataset.nw||el.textContent.trim().split(/\s+/).length<4)return;const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),ns=[];let n;while(n=tw.nextNode())ns.push(n);let seen=false;for(let k=ns.length-1;k>=0;k--){const v=ns[k].nodeValue;for(let c=v.length-1;c>=0;c--){if(/\S/.test(v[c]))seen=true;else if(seen&&v[c]!==' '){ns[k].nodeValue=v.slice(0,c).replace(/\s+$/,'')+' '+v.slice(c+1);el.dataset.nw=1;return}}}})};
 document.body.classList.remove('nojs');
 $('#htitle').textContent=H.title||'';$('#hintro').textContent=H.intro||'';
 if(A.photo)$('#pimg').src=A.photo;$('#bio').textContent=A.bio||'';
@@ -468,6 +477,12 @@ function render(p){const i=P.indexOf(p),n=P[(i+1)%P.length];
  <div class="chero"><div><div class="no">${p.no}</div><h2>${p.c}</h2><span class="ser">${p.t}</span><p>${p.d}</p>
  <dl class="kv"><dt class="mono">Role</dt><dd>${p.role}</dd><dt class="mono">Scope</dt><dd>${p.scope}</dd><dt class="mono">Sector</dt><dd>${p.sec}</dd></dl></div>
  <div class="lead${/_cutout/.test(p.cv)?' clear':''}"><img src="${im(p.cv)}" alt="${p.c} key visual"></div></div>
+ ${(p.ch||p.th||p.did.length||p.out)?`<section class="story">
+ ${p.ch?`<div class="srow"><p class="mono slab"><span class="acc">A</span> The challenge</p><p class="stx">${p.ch}</p></div>`:''}
+ ${p.th?`<div class="srow"><p class="mono slab"><span class="acc">B</span> The thinking</p><p class="stx big">${p.th}</p></div>`:''}
+ ${p.did.length?`<div class="srow"><p class="mono slab"><span class="acc">C</span> What I did</p><ol class="did">${p.did.map((d,k)=>`<li><span class="mono acc">${String(k+1).padStart(2,'0')}</span><p>${d}</p></li>`).join('')}</ol></div>`:''}
+ ${p.out?`<div class="srow"><p class="mono slab"><span class="acc">D</span> The impact</p><div><p class="stx">${p.out}</p>${p.fx.length?`<dl class="facts">${p.fx.map(f=>`<div><dt class="mono">${f.k}</dt><dd>${f.v}</dd></div>`).join('')}</dl>`:''}</div></div>`:''}
+ </section>`:''}
  <div class="chead"><p class="mono mut">The work — ${p.g.length} pieces</p><h3 style="margin-top:10px">${p.h}</h3></div>
  <div class="gal ${p.col==2?'w':p.col==1?'one':''}">${gal}</div>
  <a class="next" data-id="${n.id}" tabindex="0" role="link"><span class="mono mut">Next project — ${n.no}</span><b>${n.c} →</b></a>`;
