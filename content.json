@@ -247,41 +247,53 @@
       ]
     },
     {
-      "slug": "xl-axiata",
+      "slug": "xlsmart-ibu-pertiwi",
       "number": "07",
-      "client": "XL Axiata",
-      "category": "Campaigns & KV",
-      "sector": "Telco",
-      "tagline": "Quick service, brand intact",
-      "headline": "Social & owned channels",
-      "description": "Oversaw the visual direction for XL Axiata’s digital platforms — guiding the Junior Art Director on social and owned-channel content, including the CEO’s social media, for consistency and quality.",
-      "role": "Visual direction",
-      "scope": "Social · Owned · CEO channel",
-      "cover": "img/p19_309.webp",
+      "client": "XLSMART",
+      "category": "Brand systems & livery",
+      "sector": "Telco · CSR",
+      "tagline": "Four programmes, one name for the nation",
+      "headline": "From pitch to festival",
+      "description": "A winning CSR agency pitch that brought XLSMART’s four social programmes under one name, “XLSMART untuk Ibu Pertiwi”, then grew into a full brand guideline and festival identity.",
+      "role": "Co-lead Art Director",
+      "scope": "Pitch · Logo & identity · Brand guideline · Festival KV · Microsite",
+      "cover": "img/xlsmart_festival_kv.webp",
       "gallery": [
-        "img/p19_308.webp",
-        "img/p19_309.webp",
-        "img/p19_310.webp",
-        "img/p19_311.webp"
+        "img/xlsmart_kv_pitch.webp",
+        "img/xlsmart_campaign_logo.webp",
+        "img/xlsmart_logo_anatomy.webp",
+        "img/xlsmart_combination_logo.webp",
+        "img/xlsmart_hub_before_after.webp",
+        "img/xlsmart_sisternet_refresh.webp",
+        "img/xlsmart_microsite.webp",
+        "img/xlsmart_festival_logo.webp",
+        "img/xlsmart_event_motifs.webp",
+        "img/xlsmart_untaian.webp",
+        "img/xlsmart_seven_hands.webp",
+        "img/xlsmart_pattern_social.webp",
+        "img/xlsmart_festival_feed.webp",
+        "img/xlsmart_programme_posts.webp"
       ],
       "gallery_columns": "2",
-      "challenge": "A telco posts every day across many owned channels, including the CEO’s own social media. At that volume, quality and consistency slip unless someone holds the line.",
-      "thinking": "Speed and brand don’t have to fight. The job was to set clear visual standards and coach the team, so content could move fast without every post needing to be rescued at the end.",
+      "challenge": "XLSMART runs four long-standing CSR programmes: Sisternet, Future Ready, Teman Pintar and XLSMART Peduli. People knew the programmes, but not who was behind them, so the good work wasn’t building XLSMART’s reputation.",
+      "thinking": "Give every programme one shared owner. “XLSMART untuk Ibu Pertiwi” works as an umbrella: each programme keeps its own logo and audience, but always appears “for the motherland”, under XLSMART.",
       "did": [
-        "Oversaw the visual direction for XL Axiata’s social and owned channels",
-        "Guided the Junior Art Director day to day, from concept to final",
-        "Set the visual standards for the CEO’s social media",
-        "Reviewed output for consistency and quality"
+        "Pitch: co-led as Art Director, and created the Ibu Pertiwi logo and the main key visual",
+        "Led the social media visual direction, co-directing with a fellow Art Director",
+        "Microsite: shaped the idea with my copywriter, gathered the insights and produced the UI/UX",
+        "After the win: built the brand guideline for digital and event, including logo rules, lockups and the reasoning behind each placement",
+        "Created the festival visual elements (motifs and patterns), now approved by the client for the event",
+        "Leading key visual production and guiding fellow Art Directors on how to use the graphic elements"
       ],
-      "outcome": "High-volume social that still looks like one brand, and a junior team member who grew into owning more of the work.",
+      "outcome": "The pitch was won. The brand guideline and festival visuals are approved by the client and will carry the XLSMART untuk Ibu Pertiwi Festival on 15–⁠16 December 2026.",
       "facts": [
         {
-          "label": "Role",
-          "value": "Visual direction and team guidance"
+          "label": "Result",
+          "value": "Pitch won · guideline and festival visuals approved"
         },
         {
-          "label": "Channels",
-          "value": "Social · Owned · CEO channel"
+          "label": "Programmes",
+          "value": "Sisternet · Future Ready · Teman Pintar · XLSMART Peduli"
         }
       ]
     },
@@ -581,7 +593,7 @@
     {
       "title": "Team leadership",
       "description": "Three years leading designers and junior ADs to final, without losing their voice.",
-      "examples": "Shell Lubricants · XL Axiata"
+      "examples": "Shell Lubricants · XLSMART"
     }
   ],
   "approach": [
@@ -612,7 +624,7 @@
     "Rinso",
     "RELX",
     "GrabKios",
-    "XL Axiata",
+    "XLSMART (XL Axiata)",
     "Pelita Air",
     "Kalista",
     "INVI",
